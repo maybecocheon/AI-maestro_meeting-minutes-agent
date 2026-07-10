@@ -1,0 +1,22 @@
+# 실행 산출물 (날짜 폴더: 회의록·발송로그·메일본문 — 개인정보 포함)
+20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
+
+# 처리 완료 녹취록
+processed/*
+
+# inbox 내용물 (폴더 구조만 유지)
+inbox/*
+
+# 실제 수신자 명단 (예시 파일만 커밋)
+config/recipients.md
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+Desktop.ini
+!inbox/.gitkeep
+!processed/.gitkeep
+!config/recipients.example.md
